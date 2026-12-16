@@ -1,0 +1,1 @@
+{"why_wrong":"1NF hanya memastikan setiap kolom berisi nilai atomik, belum menyentuh dependensi parsial.","why_right":"2NF mensyaratkan semua kolom non-kunci bergantung penuh pada seluruh kunci komposit.","tip":"Kalau kuncinya gabungan dua kolom, cek apakah ada kolom yang cuma butuh salah satunya."}

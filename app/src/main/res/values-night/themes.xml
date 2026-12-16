@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.SiPintar" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ink_dark_bg</item>
+    </style>
+
+    <style name="Theme.SiPintar.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/ink</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenAnimationDuration">810</item>
+        <item name="postSplashScreenTheme">@style/Theme.SiPintar</item>
+    </style>
+</resources>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- System splash icon: mark D badge pops in with overshoot, then blinks once (810 ms total). -->
+<!-- 432dp area on the 108 grid; the system masks everything outside the inner 2/3 circle (r36). -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="432dp"
+            android:height="432dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <group
+                android:name="tile"
+                android:pivotX="54"
+                android:pivotY="54">
+                <clip-path android:pathData="M18,54a36,36 0,1 0,72 0a36,36 0,1 0,-72 0Z" />
+                <path
+                    android:fillColor="#FBB811"
+                    android:pathData="M0,0h108v108h-108z" />
+                <!-- Shrunk so the board tips and tassel stay inside the circular mask. -->
+                <group
+                    android:pivotX="54"
+                    android:pivotY="54"
+                    android:scaleX="0.82"
+                    android:scaleY="0.82">
+                    <path
+                        android:fillColor="#2F173F"
+                        android:pathData="M38,37H70V52Q54,57 38,52Z" />
+                    <path
+                        android:fillColor="#C095F1"
+                        android:pathData="M46,50H62A26,26 0,0 1,88 76V100A26,26 0,0 1,62 126H46A26,26 0,0 1,20 100V76A26,26 0,0 1,46 50Z" />
+                    <path
+                        android:fillColor="#2F173F"
+                        android:pathData="M54,21L87,35L54,49L21,35Z" />
+                    <path
+                        android:pathData="M23.5,35.5V50"
+                        android:strokeColor="#FA530F"
+                        android:strokeLineCap="round"
+                        android:strokeWidth="2.6" />
+                    <path
+                        android:fillColor="#FA530F"
+                        android:pathData="M20.8,51.5a2.7,2.7 0,1 0,5.4 0a2.7,2.7 0,1 0,-5.4 0ZM21,54h5l1.3,8.5h-7.6Z" />
+                    <path
+                        android:fillColor="#2F173F"
+                        android:pathData="M44,58H64A14,14 0,0 1,64 86H44A14,14 0,0 1,44 58Z" />
+                    <group
+                        android:name="eyes"
+                        android:pivotX="54"
+                        android:pivotY="73.5">
+                        <path
+                            android:pathData="M38,76.5a6,6 0,0 1,12 0M58,76.5a6,6 0,0 1,12 0"
+                            android:strokeColor="#FBB811"
+                            android:strokeLineCap="round"
+                            android:strokeWidth="4.4" />
+                    </group>
+                </group>
+            </group>
+        </vector>
+    </aapt:attr>
+
+    <target android:name="tile">
+        <aapt:attr name="android:animation">
+            <set>
+                <objectAnimator
+                    android:duration="500"
+                    android:propertyName="scaleX"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType">
+                    <aapt:attr name="android:interpolator">
+                        <pathInterpolator
+                            android:controlX1="0.2"
+                            android:controlY1="0.9"
+                            android:controlX2="0.3"
+                            android:controlY2="1.2" />
+                    </aapt:attr>
+                </objectAnimator>
+                <objectAnimator
+                    android:duration="500"
+                    android:propertyName="scaleY"
+                    android:valueFrom="0"
+                    android:valueTo="1"
+                    android:valueType="floatType">
+                    <aapt:attr name="android:interpolator">
+                        <pathInterpolator
+                            android:controlX1="0.2"
+                            android:controlY1="0.9"
+                            android:controlX2="0.3"
+                            android:controlY2="1.2" />
+                    </aapt:attr>
+                </objectAnimator>
+                <objectAnimator
+                    android:duration="500"
+                    android:propertyName="rotation"
+                    android:valueFrom="-10"
+                    android:valueTo="0"
+                    android:valueType="floatType">
+                    <aapt:attr name="android:interpolator">
+                        <pathInterpolator
+                            android:controlX1="0.2"
+                            android:controlY1="0.9"
+                            android:controlX2="0.3"
+                            android:controlY2="1.2" />
+                    </aapt:attr>
+                </objectAnimator>
+            </set>
+        </aapt:attr>
+    </target>
+
+    <target android:name="eyes">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="130"
+                android:interpolator="@android:interpolator/accelerate_decelerate"
+                android:propertyName="scaleY"
+                android:repeatCount="1"
+                android:repeatMode="reverse"
+                android:startOffset="550"
+                android:valueFrom="1"
+                android:valueTo="0.1"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+</animated-vector>

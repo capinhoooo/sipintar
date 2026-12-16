@@ -1,0 +1,43 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+/build
+build/
+/captures
+.externalNativeBuild
+.cxx
+.idea/
+local.properties
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.p12
+*.key
+google-services.json
+.git-credentials
+.credentials*
+
+# Backend
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local tooling and agent notes
+.claude/
+**/.claude/
+CLAUDE.md
+AGENTS.md
+.mcp.json
+memory/
+docs/superpowers/
+
+# OS
+.DS_Store

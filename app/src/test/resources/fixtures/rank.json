@@ -1,0 +1,60 @@
+{
+  "overall": {
+    "score": 70,
+    "tier": "Mahir",
+    "rated_topics": 2
+  },
+  "topics": [
+    {
+      "topic_id": "basis-data",
+      "rated": true,
+      "score": 81,
+      "tier": "Ahli",
+      "answers": 15,
+      "answers_needed": 10,
+      "idle_days": 8,
+      "days_until_drop": 1,
+      "next_tier": "Master",
+      "points_to_next": 9,
+      "focus": [
+        "Normalisasi"
+      ]
+    },
+    {
+      "topic_id": "pemrograman",
+      "rated": false,
+      "score": null,
+      "tier": null,
+      "answers": 4,
+      "answers_needed": 10,
+      "idle_days": null,
+      "days_until_drop": null,
+      "next_tier": null,
+      "points_to_next": null,
+      "focus": []
+    }
+  ],
+  "race": {
+    "this_week": [
+      30,
+      125,
+      220,
+      null,
+      null,
+      null,
+      null
+    ],
+    "last_week": [
+      0,
+      95,
+      95,
+      95,
+      95,
+      95,
+      95
+    ],
+    "has_opponent": true,
+    "beat_last_week": true,
+    "freeze_awarded": true
+  }
+}

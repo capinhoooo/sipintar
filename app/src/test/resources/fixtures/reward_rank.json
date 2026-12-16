@@ -1,0 +1,17 @@
+{
+  "xp_awarded": 95,
+  "streak_current": 3,
+  "streak_extended": true,
+  "level": 2,
+  "leveled_up": false,
+  "new_badges": [],
+  "quests_completed": [],
+  "streak_repaired": false,
+  "rank_up": {
+    "topic_id": "basis-data",
+    "topic_name": "Basis Data",
+    "tier": "Mahir",
+    "first_rating": true
+  },
+  "race_freeze_awarded": true
+}

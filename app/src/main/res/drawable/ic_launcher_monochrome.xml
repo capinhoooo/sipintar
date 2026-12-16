@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-color mark D: the visor is cut out of the head (evenOdd) so the solid eyes read inside it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:pathData="M38,37H70V52Q54,57 38,52Z" />
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M46,50H62A26,26 0,0 1,88 76V100A26,26 0,0 1,62 126H46A26,26 0,0 1,20 100V76A26,26 0,0 1,46 50ZM44,58H64A14,14 0,0 1,64 86H44A14,14 0,0 1,44 58Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,21L87,35L54,49L21,35Z" />
+    <path
+        android:pathData="M23.5,35.5V50"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M20.8,51.5a2.7,2.7 0,1 0,5.4 0a2.7,2.7 0,1 0,-5.4 0ZM21,54h5l1.3,8.5h-7.6Z" />
+    <path
+        android:pathData="M38,76.5a6,6 0,0 1,12 0M58,76.5a6,6 0,0 1,12 0"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.4" />
+</vector>

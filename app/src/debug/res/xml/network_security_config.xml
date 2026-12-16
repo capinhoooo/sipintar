@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Debug only: the dev backend may be on any LAN address over plain HTTP. Release keeps main's config. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

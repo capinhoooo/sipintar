@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "key": "streak_repair:u1:2026-11-18",
+      "kind": "streak_repair",
+      "title": "Streak 14 harimu bisa dipulihkan",
+      "body": "Selesaikan 2 kuis hari ini sebelum tengah malam.",
+      "deep_link": "sipintar://streak-repair"
+    },
+    {
+      "key": "weekly:u1:2026-11-22",
+      "kind": "weekly",
+      "title": "Rekap belajarmu minggu ini",
+      "body": "120 XP, streak 5 hari, 3 kuis. Peringkat 2 minggu ini.",
+      "deep_link": null
+    }
+  ]
+}
